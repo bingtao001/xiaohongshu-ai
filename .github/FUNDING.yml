@@ -1,0 +1,7 @@
+# 赞助配置
+github: [your-github-username]
+patreon: # 可选
+open_collective: # 可选
+ko_fi: # 可选
+tidelift: # 可选
+custom: ['https://your-website.com/sponsor']
